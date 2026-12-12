@@ -1,0 +1,35 @@
+/* Configurações gerais */
+
+body {
+    font-family: var(--font-body);
+    background-color: var(--color-Branco);
+    color: var(--color-CinzaEscuro);
+}
+
+/* Header */
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background-color: var(--color-Branco);
+}
+
+.logo {
+    width: 150px;
+}
+
+header nav ul {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    list-style: none;
+}
+
+header nav ul li a {
+    text-decoration: none;
+    color: var(--color-CinzaEscuro);
+    font-size: var(--font-size-body);
+    font-weight: bold;
+}
